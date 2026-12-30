@@ -21,6 +21,7 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [Android Enterprise device management overview](https://source.android.com/docs/devices/admin) - How Android Enterprise works: device policy controllers (DPC), fully managed devices and work profiles, straight from AOSP.
 - [Android Management API — enroll and provision a device](https://developers.google.com/android/management/provision-device) - Google's cloud API (AMAPI) for managing devices: enrollment tokens, QR/NFC/zero-touch provisioning, work profile vs fully managed.
+- [Android Security Bulletins](https://source.android.com/docs/security/bulletin) - Official index of Android security bulletins; use it to see which vulnerabilities each security patch level fixes and check whether a device is up to date.
 
 ## Device Management Modes
 
